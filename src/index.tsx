@@ -4,10 +4,10 @@ import App from "./App";
 import "./styles/index.scss";
 
 ReactDOM.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>,
-  document.getElementById("root")
+    <React.StrictMode>
+        <App />
+    </React.StrictMode>,
+    document.getElementById("root")
 );
 
 // export { default as Button } from "./components/Button"
